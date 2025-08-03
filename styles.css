@@ -70,8 +70,6 @@ body {
 
 /* ==== NAVBAR ==== */
 nav.nav {
-  background: var(--card-bg);
-  color: var(--text-color-60);
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -80,6 +78,8 @@ nav.nav {
   width: 100%;
   top: 0;
   z-index: 1000;
+  background: var(--card-bg);
+  color: var(--text-color-60);
 }
 
 .logo {
@@ -116,6 +116,7 @@ nav.nav {
 
 /* ==== MOBILE MENU ==== */
 @media (max-width: 768px) {
+  /* this block focuses on making the sidebar to be vissible in smaller devices while hiding the navlinks  */
   .nav-links {
     display: none;
   }
@@ -236,32 +237,12 @@ nav.nav {
 .social-icons a:hover {
   transform: translateY(-5px);
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  background-color: var(--cooprate-color);
 }
 .social-icons a img {
   width: 100%;
   height: 100%;
   object-fit: contain;
-}
-
-/* Brand Colors */
-.social-icons a:nth-child(1) {
-  color: #0077b5;
-} /* LinkedIn */
-.social-icons a:nth-child(2) {
-  color: #333;
-} /* GitHub */
-.social-icons a:nth-child(3) {
-  color: #1da1f2;
-} /* Twitter */
-.social-icons a:nth-child(4) {
-  color: #3b5998;
-} /* Facebook */
-.social-icons a:nth-child(5) {
-  color: #e4405f;
-} /* Instagram */
-
-body.dark .social-icons a {
-  background: #222;
 }
 
 /* ==== ABOUT ==== */
@@ -508,7 +489,7 @@ body.dark .social-icons a {
 }
 /* ===SKILLS, EDUCATION AND  EXPERIENCE ENDS  */
 
-/* ===== OVERVIEW ==== */
+/* ===== OVERVIEW  ==== */
 .overview-container {
   display: flex;
   align-items: center;
@@ -561,6 +542,7 @@ body.dark .social-icons a {
     width: 100%;
   }
 }
+/* ===== OVERVIEW ENDS ==== */
 
 /* ==== SERVICES ==== */
 .services-container {
@@ -592,9 +574,10 @@ body.dark .social-icons a {
   border-radius: 50%;
   margin-bottom: 10px;
 }
-
+/* ==== SERVICES ENDS ==== */
 /* ==== PORTFOLIO ==== */
 .portfolio-grid {
+  /*3 card column display*/
   display: grid;
   gap: 20px;
   grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -682,9 +665,9 @@ body.dark .social-icons a {
     color: var(--bg-color);
   }
 }
+/* ==== PORTFOLIO ENDS==== */
+/* ==== CONTACT SECTION ==== */
 
-/* ==== CONTACT ==== */
-/* === Contact Section === */
 .contact-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -790,6 +773,7 @@ body.dark .social-icons a {
     grid-template-columns: 1fr;
   }
 }
+/* ==== CONTACT SECTION ENDS ==== */
 
 /* ==== FOOTER ==== */
 .footer {
@@ -867,10 +851,6 @@ body.dark .social-icons a {
   nav ul {
     flex-wrap: wrap;
     gap: 10px;
-  }
-
-  .tab-buttons {
-    justify-content: center;
   }
 
   .about-content,
