@@ -340,35 +340,35 @@ nav.nav {
 }
 /* skills section */
 
-.about-details-content .skills {
+.skills {
   display: flex;
   flex-direction: column;
   max-width: 100%;
   margin-top: 20px;
 }
-.about-details-content .skills .skill-item {
+.skill-item {
   flex: 0 0 100%;
   width: 100%;
 }
-.about-details-content .skills .skill-item h5 {
-  line-height: 40px;
+.skill-item h5 {
+  line-height: 30px;
   font-weight: 600;
-  font-size: 16px;
+  font-size: 13px;
   color: var(--text-color-30);
   text-transform: capitalize;
   margin: 0;
 }
-.about-details-content .skills .skill-item .progress {
+.skill-item .progress {
   background-color: var(--card-bg);
-  height: 7px;
-  border-radius: 4px;
+  height: 5px;
+  border-radius: 2.5px;
   width: 100%;
   position: relative;
 }
-.about-details-content .skills .skill-item {
-  margin-bottom: 30px;
+.skill-item {
+  margin-bottom: 15px;
 }
-.about-details-content .skills .skill-item .progress .progress-in {
+.skill-item .progress .progress-in {
   position: absolute;
   left: 0;
   top: 0;
@@ -376,18 +376,17 @@ nav.nav {
   border-radius: 4px;
   background-color: var(--cooprate-color);
 }
-.about-details-content .skills .skill-item .skill-percent {
-  line-height: 40px;
+.skill-item .skill-percent {
+  line-height: 30px;
   color: var(--text-color-10);
   position: absolute;
   right: 0;
-  top: -40px;
+  top: -30px;
   font-weight: 400;
 }
 
 .about-details-content .row-education-experience {
   display: flex;
-  align-items: start;
   justify-content: center;
   width: 100%;
 }
@@ -405,6 +404,7 @@ nav.nav {
 }
 
 .about-details-content h3.title {
+  text-align: start;
   font-size: 24px;
   margin-bottom: 10px;
   font-weight: 700;
@@ -482,8 +482,7 @@ nav.nav {
   .experience,
   .education {
     display: flex;
-    justify-content: center;
-    align-items: center;
+
     max-width: 100%;
   }
 }
