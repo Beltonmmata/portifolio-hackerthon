@@ -6,7 +6,7 @@ Welcome to my personal portfolio website, created for the **PLP July 2025 Hackat
 
 ## 🚀 Live Demo
 
-🔗 [https://belton-portifolio.netlify.app](https://belton-portifolio.netlify.app)
+🔗 [https://hackerthon-portifolio.netlify.app/](https://hackerthon-portifolio.netlify.app/)
 
 ---
 
